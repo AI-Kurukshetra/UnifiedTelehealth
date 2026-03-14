@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-03-14T18:15:42.9821555+05:30",
+  "scenarios": [
+    {
+      "id": "MKT-001",
+      "module": "Marketing Landing",
+      "type": "positive",
+      "spec": "tests/e2e/home.spec.ts",
+      "description": "Hero, CTA links, and doctor roster render for anonymous visitors."
+    },
+    {
+      "id": "AUTH-001",
+      "module": "Authentication",
+      "type": "positive",
+      "spec": "tests/e2e/auth.spec.ts",
+      "description": "Doctor signs in with password, hits dashboard nav, then logs out."
+    },
+    {
+      "id": "AUTH-002",
+      "module": "Authentication",
+      "type": "negative",
+      "spec": "tests/e2e/auth.spec.ts",
+      "description": "Invalid login attempt shows credential error banner."
+    },
+    {
+      "id": "DB-OVERVIEW-001",
+      "module": "Dashboard Overview",
+      "type": "regression",
+      "spec": "tests/e2e/dashboard-overview.spec.ts",
+      "description": "Live Ops metrics and nav links render for authenticated providers."
+    },
+    {
+      "id": "APPT-001",
+      "module": "Appointments",
+      "type": "edge",
+      "spec": "tests/e2e/appointments.spec.ts",
+      "description": "Status tabs toggle, scheduler mocks slots, and admin boards handle availability/time-off errors."
+    },
+    {
+      "id": "MSG-001",
+      "module": "Secure Messaging",
+      "type": "positive",
+      "spec": "tests/e2e/messages.spec.ts",
+      "description": "Conversation selector updates active chat and composer sends message with attachment."
+    },
+    {
+      "id": "MSG-002",
+      "module": "Secure Messaging",
+      "type": "negative",
+      "spec": "tests/e2e/messages.spec.ts",
+      "description": "Attachment upload failures surface security banner without sending payload."
+    },
+    {
+      "id": "PATIENT-001",
+      "module": "Patient Portal",
+      "type": "regression",
+      "spec": "tests/e2e/patient-portal.spec.ts",
+      "description": "Clinical summary cards load and secure messages list server data."
+    },
+    {
+      "id": "PAY-001",
+      "module": "Payments",
+      "type": "edge",
+      "spec": "tests/e2e/payments.spec.ts",
+      "description": "Stripe fallback messaging renders when config missing."
+    },
+    {
+      "id": "PAY-002",
+      "module": "Insurance Verification",
+      "type": "positive",
+      "spec": "tests/e2e/payments.spec.ts",
+      "description": "Auto-filled patient id submits mocked verification successfully."
+    },
+    {
+      "id": "QUEUE-001",
+      "module": "Patient Queue",
+      "type": "regression",
+      "spec": "tests/e2e/queue-clinical-notes.spec.ts",
+      "description": "Queue view renders patient cards or empty-state guard."
+    },
+    {
+      "id": "NOTES-001",
+      "module": "Clinical Notes",
+      "type": "positive",
+      "spec": "tests/e2e/queue-clinical-notes.spec.ts",
+      "description": "Template entry saves and refreshes mocked note list."
+    },
+    {
+      "id": "NOTES-002",
+      "module": "Clinical Notes",
+      "type": "negative",
+      "spec": "tests/e2e/queue-clinical-notes.spec.ts",
+      "description": "Server errors bubble up as status text."
+    },
+    {
+      "id": "PROFILE-001",
+      "module": "Profile",
+      "type": "positive",
+      "spec": "tests/e2e/profile.spec.ts",
+      "description": "Profile form update completes and shows confirmation banner."
+    },
+    {
+      "id": "PROFILE-002",
+      "module": "Profile",
+      "type": "security",
+      "spec": "tests/e2e/profile.spec.ts",
+      "description": "Invalid profile/password submissions redirect with validation errors and enforce logout access control."
+    }
+  ]
+}

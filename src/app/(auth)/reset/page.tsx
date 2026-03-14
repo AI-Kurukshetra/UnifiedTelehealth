@@ -9,6 +9,14 @@ export default function ResetPage() {
   return (
     <div className="space-y-6">
       <div className="space-y-2">
+        <div className="flex items-center gap-3">
+          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-semibold text-neutral-900">
+            T
+          </div>
+          <p className="text-xs uppercase tracking-[0.35em] text-neutral-400">
+            Telehealth
+          </p>
+        </div>
         <h1 className="text-2xl font-semibold text-neutral-900">Reset password</h1>
         <p className="text-sm text-neutral-500">
           We will email you a secure reset link.
@@ -18,7 +26,7 @@ export default function ResetPage() {
         <label className="block text-sm font-medium text-neutral-700">
           Email
           <input
-            className="mt-1 w-full rounded-lg border border-neutral-200 px-3 py-2 text-sm"
+            className="mt-1 w-full rounded-lg border border-neutral-200 px-3 py-2 text-sm focus:border-neutral-400 focus:outline-none"
             name="email"
             type="email"
             placeholder="you@clinic.com"
@@ -40,3 +48,4 @@ export default function ResetPage() {
     </div>
   );
 }
+

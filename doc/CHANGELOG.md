@@ -1,0 +1,67 @@
+﻿# Changelog
+- 2026-03-14 11:29 Added `Read.md` with project overview and common commands.
+- 2026-03-14 11:30 Renamed `Read.md` to `README.md`.- 2026-03-14 12:21 Added magic-link auth flow and auth callback route.
+- 2026-03-14 12:21 Added initial Supabase migration with core tables and RLS enabled.
+- 2026-03-14 12:21 Added API route stubs for core resources.
+- 2026-03-14 12:50 Added API logic for appointments/messages/patients with Zod validation.
+- 2026-03-14 12:50 Added RLS policies for core tables in new migration.
+- 2026-03-14 12:31 Added providers API with list/create endpoints.
+- 2026-03-14 12:34 Added appointment reschedule/cancel endpoint.
+- 2026-03-14 12:36 Added Patient Portal page shell.
+- 2026-03-14 12:37 Patient Portal now fetches appointments and messages from APIs.
+- 2026-03-14 12:39 Added secure messaging UI shell.
+- 2026-03-14 12:41 Added documents API and message attachment handling.
+- 2026-03-14 12:44 Added Supabase Storage upload endpoint for documents.
+- 2026-03-14 12:44 Added provider patient queue UI stub.
+- 2026-03-14 12:46 Added /api/documents/[id]/download for signed URLs.
+- 2026-03-14 12:46 Enforced upload limits for documents.
+- 2026-03-14 13:53 Wired pnpm dev through dev-with-browser.mjs to open Chrome automatically.
+- 2026-03-14 14:12 Applied new styling to auth and dashboard pages.
+- 2026-03-14 14:15 Dashboard routes now live under /dashboard; README restored.
+- 2026-03-14 14:24 Added UI polish: icons, shadows, animations.
+- 2026-03-14 14:30 Added video session stub endpoint and reminder scheduling APIs.
+- 2026-03-14 14:30 Added appointment actions UI for video + reminders.
+- 2026-03-14 14:36 Switched video sessions to Twilio and added access token generation.
+- 2026-03-14 14:40 Added Twilio Video client UI for live video.
+- 2026-03-14 14:43 Swapped video sessions to Zoom stub and removed Twilio deps.
+- 2026-03-14 14:45 Added Zoom meeting details card in appointment actions.
+- 2026-03-14 14:47 Added meeting time and participants list UI.
+- 2026-03-14 14:52 Added medical records, prescriptions, lab results, and vitals APIs.
+- 2026-03-14 14:52 Patient portal now renders full data sections.
+- 2026-03-14 14:56 Added provider availability and scheduling APIs with UI scheduler.
+- 2026-03-14 14:58 Added availability admin UI for providers.
+- 2026-03-14 15:01 Added time-off UI and GET endpoint.
+- 2026-03-14 15:12 Added Stripe payment intent API and webhook.
+- 2026-03-14 15:12 Added insurance verification stub API and schema.
+- 2026-03-14 15:15 Added payments UI with Stripe PaymentElement.
+- 2026-03-14 15:16 Insurance verification form added.
+- 2026-03-14 15:17 Insurance verification form now auto-loads patient ID.
+- 2026-03-14 15:24 Added clinical notes table, API, and UI.
+
+
+
+
+- 2026-03-14 15:47 Register now sends magic link with user metadata.
+- 2026-03-14 16:05 Added password-based login and signup alongside magic links.
+
+- 2026-03-14 16:18 Added doctor overview image and feedback section on landing page.
+- 2026-03-14 16:27 Landing page doctor overview now uses /images/doctors/1.jpg.
+- 2026-03-14 16:35 Added doctors grid on landing page.
+- 2026-03-14 16:43 Added doctor profiles grid to dashboard overview.
+- 2026-03-14 16:50 Dashboard doctor profiles now show specialty descriptions and 2-column layout.
+- 2026-03-14 16:54 Landing page doctor profiles now show specialty descriptions and 2-column layout.
+- 2026-03-14 17:02 Added scripts/seed-dev-data.mjs for Supabase demo data.
+- 2026-03-14 17:05 Updated seed script to use admin listUsers for email lookup.
+- 2026-03-14 17:10 Expanded seed script to populate empty tables with at least five rows each.
+- 2026-03-14 17:20 Added /dashboard/profile page with profile update, password reset, and logout.
+- 2026-03-14 17:22 Patient Portal server fetch now forwards auth cookies for API data.
+- 2026-03-14 17:28 Patient Portal now falls back to the first patient record when a provider is logged in.
+- 2026-03-14 17:36 Messages page now showcases a conversation list with threaded chat + composer.
+- 2026-03-14 17:47 Appointment buttons now filter status-specific data with vivid gradients per state.
+- 2026-03-14 17:50 Messages list now pulls profile names so patient threads show user names instead of generic titles.
+- 2026-03-14 17:53 Messages timestamps now render with fixed UTC values to avoid hydration mismatch.
+- 2026-03-14 18:02 Messages left column now looks up participant names/roles so every thread is labeled with the real user.
+- 2026-03-14 18:15 Message composer now only sends to the selected conversation (recipient ID input removed).
+- 2026-03-14 18:25 Added video & calling icons to the chat header plus an icon-only send button.
+- 2026-03-14 18:08 Messages now rely only on profile metadata (name/role) so the left column labels the correct participant.
+- 2026-03-14 18:40 Added MCP-aligned Playwright E2E suite, helper utilities, and manifest; installed @playwright/test dev dependency and recorded playwright test listing for regression tracking.
